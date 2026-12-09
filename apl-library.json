@@ -1,20 +1,20 @@
 {
-  "name": "pl_extension",
-  "package": "pl-extension",
-  "version": "1.0.0",
-  "title": "مكتبة pl_extension — مكتبة pl_extension للغة APL للغة APL",
-  "description": "مكتبة pl_extension للغة APL. كلمات عربية للغة APL تلف حزمة pl_extension.",
-  "entry": "pl_extension_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pl-extension"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pl_extension"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pl_extension"
+ "name": "pl_extension",
+ "package": "pl-extension",
+ "version": "1.0.0",
+ "title": "مكتبة pl_extension للغة APL",
+ "description": "مكتبة pl_extension للغة APL. كلمات عربية للغة APL تلف حزمة pl_extension.",
+ "entry": "pl_extension_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pl-extension"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pl_extension"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pl_extension"
 }
