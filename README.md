@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pl_extension للغة APL
 
 مكتبة pl_extension للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pl_extension`.
